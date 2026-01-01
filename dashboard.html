@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+
+<nav>
+  <h2>Phishing Simulator</h2>
+  <a href="index.html">Home</a>
+  <a href="learn.html">Learn</a>
+  <a href="simulator.html">Simulator</a>
+  <a class="active" href="dashboard.html">Dashboard</a>
+</nav>
+
+<section class="content">
+  <h1>User Awareness Report</h1>
+  <p>Clicked on phishing links: <span id="clickCount">0</span></p>
+  <p>Reported phishing correctly: <span id="reportCount">0</span></p>
+  <p>Ignored emails: <span id="ignoreCount">0</span></p>
+
+  <button onclick="resetData()" class="btn">Reset Data</button>
+</section>
+
+</body>
+</html>

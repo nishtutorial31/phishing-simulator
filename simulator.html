@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Phishing Simulator</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+
+<nav>
+  <h2>Phishing Simulator</h2>
+  <a href="index.html">Home</a>
+  <a href="learn.html">Learn</a>
+  <a class="active" href="simulator.html">Simulator</a>
+  <a href="dashboard.html">Dashboard</a>
+</nav>
+
+<section class="sim-box">
+  <h2>📩 Fake Email Simulation</h2>
+  
+  <div class="email">
+    <b>From:</b> security@bankalerts.com<br>
+    <b>Subject:</b> Important! Verify Your Account <br><br>
+    Dear user,<br>
+    Your account will be suspended in 24 hours.<br>
+    Click the link below to verify immediately:<br><br>
+    <a href="#">https://secure-bank-verify.com</a><br><br>
+    Regards,<br>
+    Bank Security Team
+  </div>
+
+  <button onclick="clickLink()" class="bad">Click Link</button>
+  <button onclick="reportPhish()" class="good">Report Phishing</button>
+  <button onclick="ignoreMail()" class="neutral">Ignore</button>
+
+  <p id="result"></p>
+</section>
+
+</body>
+</html>

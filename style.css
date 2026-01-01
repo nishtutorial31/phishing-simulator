@@ -1,0 +1,16 @@
+body { margin:0; font-family:Arial; background:#f8f9fa; }
+nav { background:#111; padding:15px; color:#fff; display:flex; gap:20px; align-items:center; }
+nav a { color:white; text-decoration:none; margin-right:15px; }
+nav a.active { font-weight:bold; text-decoration:underline; }
+
+.hero { text-align:center; padding:100px; }
+.btn { background:#007bff; color:white; padding:10px 20px; border-radius:5px; text-decoration:none; }
+
+.content, .sim-box { width:60%; margin:auto; padding:20px; }
+.email { background:white; padding:15px; border-radius:5px; border:1px solid #ccc; margin-bottom:20px; }
+
+.good { background:green; color:white; padding:10px 20px; margin:5px; }
+.bad { background:red; color:white; padding:10px 20px; margin:5px; }
+.neutral { background:gray; color:white; padding:10px 20px; margin:5px; }
+
+footer { text-align:center; padding:10px; background:#222; color:#fff; margin-top:30px; }
